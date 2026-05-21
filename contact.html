@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us at JB Constructions</title>
+  <meta name="description" content="Contact JB Constructions for a free quote on construction, engineering, paving, tiling, painting and plumbing services in Zimbabwe.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin: 60px 0; }
+    .contact-card {
+      background: var(--navy);
+      border: 1px solid rgba(244,180,0,0.2);
+      border-radius: 8px;
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .contact-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+    .contact-card-icon { font-size: 2.4rem; margin-bottom: 16px; }
+    .contact-card h3 { color: var(--gold); font-size: 1rem; margin-bottom: 10px; }
+    .contact-card p, .contact-card a { color: var(--light-gray); font-size: 0.95rem; }
+    .contact-card a:hover { color: var(--gold); }
+    .map-placeholder {
+      background: var(--navy);
+      border: 1px solid rgba(244,180,0,0.2);
+      border-radius: 8px;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--light-gray);
+      margin-top: 60px;
+      font-size: 0.95rem;
+    }
+    .map-placeholder span { font-size: 3rem; }
+    .faq { padding: 100px 0; background: var(--navy); }
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 50px; }
+    .faq-item {
+      background: var(--royal-blue);
+      border: 1px solid rgba(244,180,0,0.15);
+      border-radius: 8px;
+      padding: 28px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .faq-item:hover { border-color: var(--gold); }
+    .faq-item h4 { color: var(--gold); font-size: 0.95rem; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 10px; }
+    .faq-item h4::before { content: 'Q:'; color: rgba(244,180,0,0.6); flex-shrink: 0; }
+    .faq-item p { color: var(--light-gray); font-size: 0.88rem; line-height: 1.75; }
+    @media (max-width: 768px) {
+      .faq-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">JB</div>
+      <div class="logo-text">
+        <span class="brand">JB CONSTRUCTIONS</span>
+        <span class="tagline">Quality &middot; Precision &middot; Excellence</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta active">Get a Quote</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Get In <span>Touch</span></h1>
+    <div class="gold-line"></div>
+    <p>Request a free quote or reach us on any of the channels below</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>&#8250;</span>
+      <span>Contact</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section style="padding:80px 0;background:var(--royal-blue);">
+  <div class="container">
+    <h2 class="section-title fade-in">How to <span>Reach Us</span></h2>
+    <div class="gold-line"></div>
+    <div class="contact-cards">
+      <div class="contact-card fade-in">
+        <div class="contact-card-icon">&#128222;</div>
+        <h3>Call Us</h3>
+        <p><a href="tel:+263782125384">+263 782 125 384</a></p>
+        <p style="margin-top:6px;"><a href="tel:+263718406099">+263 718 406 099</a></p>
+      </div>
+      <div class="contact-card fade-in">
+        <div class="contact-card-icon">&#128172;</div>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/263782125384" target="_blank" rel="noopener">+263 782 125 384</a></p>
+        <p style="margin-top:6px;font-size:0.82rem;color:rgba(217,217,217,0.6);">Chat with us anytime</p>
+      </div>
+      <div class="contact-card fade-in">
+        <div class="contact-card-icon">&#9993;</div>
+        <h3>Email Us</h3>
+        <p><a href="mailto:jabubervan@gmail.com">jabubervan@gmail.com</a></p>
+        <p style="margin-top:6px;font-size:0.82rem;color:rgba(217,217,217,0.6);">We reply within 24 hours</p>
+      </div>
+      <div class="contact-card fade-in">
+        <div class="contact-card-icon">&#128205;</div>
+        <h3>Our Location</h3>
+        <p>Zimbabwe</p>
+        <p style="margin-top:6px;font-size:0.82rem;color:rgba(217,217,217,0.6);">Serving nationwide</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL CONTACT FORM -->
+<section class="contact" style="background:var(--navy);">
+  <div class="container">
+    <h2 class="section-title fade-in">Request a <span>Free Quote</span></h2>
+    <div class="gold-line"></div>
+    <p class="section-subtitle fade-in">Fill in the form below and our team will get back to you within 24 hours</p>
+    <div class="contact-grid">
+      <div class="contact-info fade-in">
+        <h3>Why Contact Us?</h3>
+        <p>Whether you have a small renovation or a large commercial project in mind, we're here to help. Our team will review your requirements, arrange a site visit if needed, and provide a detailed, no-obligation quote.</p>
+        <div class="contact-item">
+          <div class="contact-icon">&#128222;</div>
+          <div class="contact-detail">
+            <strong>Phone / WhatsApp</strong>
+            <span><a href="tel:+263782125384">+263 782 125 384</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#128222;</div>
+          <div class="contact-detail">
+            <strong>Alternative Phone</strong>
+            <span><a href="tel:+263718406099">+263 718 406 099</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#9993;</div>
+          <div class="contact-detail">
+            <strong>Email Address</strong>
+            <span><a href="mailto:jabubervan@gmail.com">jabubervan@gmail.com</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#128205;</div>
+          <div class="contact-detail">
+            <strong>Coverage Area</strong>
+            <span>Zimbabwe (Nationwide)</span>
+          </div>
+        </div>
+        <div style="margin-top:32px;padding:24px;background:rgba(244,180,0,0.07);border:1px solid rgba(244,180,0,0.25);border-radius:8px;">
+          <p style="color:var(--gold);font-family:'Poppins',sans-serif;font-weight:700;font-size:0.9rem;margin-bottom:6px;">&#128293; CALL TODAY FOR A FREE QUOTATION</p>
+          <p style="color:var(--light-gray);font-size:0.88rem;line-height:1.7;margin:0;">No obligation. We assess your project and provide a transparent, detailed quote that is completely free of charge.</p>
+        </div>
+      </div>
+      <div class="contact-form fade-in">
+        <h3>Project Quote Request</h3>
+        <form id="quoteForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" name="phone" placeholder="+263 ..." required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Service Required *</label>
+            <select name="service" required>
+              <option value="">Select a service...</option>
+              <option>Civil Engineering Works</option>
+              <option>Architectural Designs</option>
+              <option>Bill of Quantities (BOQ)</option>
+              <option>Construction Works</option>
+              <option>Painting</option>
+              <option>Paving</option>
+              <option>Tiling</option>
+              <option>Plumbing</option>
+              <option>Multiple Services</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Project Location</label>
+              <input type="text" name="location" placeholder="City / Town">
+            </div>
+            <div class="form-group">
+              <label>Approximate Budget</label>
+              <select name="budget">
+                <option value="">Prefer not to say</option>
+                <option>Under $500</option>
+                <option>$500 to $2,000</option>
+                <option>$2,000 to $10,000</option>
+                <option>$10,000 to $50,000</option>
+                <option>$50,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Project Details *</label>
+            <textarea name="details" placeholder="Describe your project including size, scope, timeline, special requirements, or any questions..." required style="min-height:140px;"></textarea>
+          </div>
+          <p class="send-label">Choose how to send your quote request:</p>
+          <div class="send-buttons">
+            <button type="button" class="btn-send btn-email" onclick="sendViaEmail()">&#9993; Send via Email</button>
+            <button type="button" class="btn-send btn-whatsapp" onclick="sendViaWhatsApp()">&#128172; Send via WhatsApp</button>
+          </div>
+          <div class="form-success" id="formSuccess">&#10003; Opening your chosen app with the quote details filled in&hellip;</div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Map Placeholder -->
+    <div class="map-placeholder fade-in">
+      <span>&#128205;</span>
+      <p>JB Constructions serving Zimbabwe Nationwide</p>
+      <a href="https://wa.me/263782125384" target="_blank" rel="noopener" class="btn-primary" style="margin-top:8px;">Chat on WhatsApp for Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <h2 class="section-title fade-in">Frequently Asked <span>Questions</span></h2>
+    <div class="gold-line"></div>
+    <p class="section-subtitle fade-in">Answers to common questions about our services and process</p>
+    <div class="faq-grid">
+      <div class="faq-item fade-in">
+        <h4>How do I get a quote from JB Constructions?</h4>
+        <p>Simply fill in the quote form above, call us directly, or send a WhatsApp message. We will arrange a consultation and provide a detailed, free quote for your project.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>How long does it take to get a quote?</h4>
+        <p>For most projects, we provide a preliminary quote within 24 to 48 hours. For larger or more complex projects, we may need to conduct a site visit before finalizing costs.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>Do you handle both residential and commercial projects?</h4>
+        <p>Yes. JB Constructions handles residential homes, commercial buildings, industrial structures, renovations, and finishing works of all sizes across Zimbabwe.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>What areas do you serve?</h4>
+        <p>We serve clients nationwide across Zimbabwe. Contact us to discuss your project location and we will arrange to visit your site.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>Do you provide a written contract?</h4>
+        <p>Yes. All our projects are backed by a written agreement that outlines scope, timeline, materials, and costs, giving you complete peace of mind.</p>
+      </div>
+      <div class="faq-item fade-in">
+        <h4>Can you help with council plans and approvals?</h4>
+        <p>Yes. Our architectural design service includes the preparation of council-approved drawings and we can assist with the submission and approval process.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>DON&rsquo;T WAIT. START YOUR PROJECT TODAY</h2>
+    <p>Call us or send a WhatsApp message and we&rsquo;ll get back to you right away.</p>
+    <div class="cta-buttons">
+      <a href="tel:+263782125384" class="btn-navy">&#128222; +263 782 125 384</a>
+      <a href="https://wa.me/263782125384" target="_blank" rel="noopener" class="btn-navy">&#128172; WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon">JB</div>
+          <div class="logo-text">
+            <span class="brand">JB CONSTRUCTIONS</span>
+            <span class="tagline">Quality &middot; Precision &middot; Excellence</span>
+          </div>
+        </div>
+        <p>Professional construction and engineering solutions. We build with quality, precision, and dedication to customer satisfaction across Zimbabwe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="service.html">Civil Engineering</a></li>
+          <li><a href="service.html">Architectural Design</a></li>
+          <li><a href="service.html">Construction Works</a></li>
+          <li><a href="service.html">Paving &amp; Tiling</a></li>
+          <li><a href="service.html">Painting &amp; Plumbing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item"><span class="footer-contact-icon">&#128222;</span><span>+263 782 125 384</span></div>
+        <div class="footer-contact-item"><span class="footer-contact-icon">&#128222;</span><span>+263 718 406 099</span></div>
+        <div class="footer-contact-item"><span class="footer-contact-icon">&#9993;</span><span>jabubervan@gmail.com</span></div>
+        <div class="footer-contact-item"><span class="footer-contact-icon">&#128205;</span><span>Zimbabwe</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 <span class="gold-text">JB Constructions</span>. All rights reserved.</p>
+      <p>Engineering the Future with <span class="gold-text">Quality &amp; Precision</span></p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/263782125384" class="whatsapp-float" target="_blank" rel="noopener" title="Chat on WhatsApp">&#128172;</a>
+
+<script src="project.js"></script>
+</body>
+</html>
